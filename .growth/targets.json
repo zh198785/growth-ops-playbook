@@ -1,0 +1,31 @@
+{
+  "period": "2026-Q1",
+  "growth_targets": {
+    "monthly_signups": {
+      "jan": 2000,
+      "feb": 2400,
+      "mar": 3000
+    },
+    "paid_users_end_of_quarter": 500,
+    "mrr_end_of_quarter_usd": 10000,
+    "nps_target": 50
+  },
+  "acquisition_channel_mix": {
+    "organic_seo": 0.30,
+    "developer_community": 0.25,
+    "paid_search": 0.20,
+    "referral_viral": 0.15,
+    "kol_partnerships": 0.10
+  },
+  "experiment_cadence": {
+    "running_experiments_at_any_time": 3,
+    "experiments_per_month": 4,
+    "min_confidence_to_ship": 0.95
+  },
+  "content_targets": {
+    "blog_posts_per_month": 4,
+    "hn_posts_per_month": 1,
+    "twitter_threads_per_week": 2,
+    "kol_partnerships_per_month": 2
+  }
+}

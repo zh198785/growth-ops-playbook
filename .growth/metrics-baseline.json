@@ -1,0 +1,48 @@
+{
+  "last_updated": "2026-03-20",
+  "product": "your_product_name",
+  "kpis": {
+    "acquisition": {
+      "daily_signups_target": 100,
+      "weekly_growth_rate_target": 0.10,
+      "organic_traffic_share_target": 0.40,
+      "cac_target_usd": 50,
+      "payback_period_months_target": 6
+    },
+    "activation": {
+      "install_completion_rate_target": 0.80,
+      "first_task_completion_rate_target": 0.60,
+      "d1_retention_target": 0.70,
+      "aha_moment_definition": "用户在真实项目中完成了第一次有意义的AI辅助任务"
+    },
+    "retention": {
+      "d7_retention_target": 0.40,
+      "d30_retention_target": 0.25,
+      "monthly_churn_rate_target": 0.05,
+      "dau_mau_ratio_target": 0.25
+    },
+    "revenue": {
+      "free_to_paid_conversion_target": 0.08,
+      "ltv_cac_ratio_target": 3.0,
+      "monthly_churn_target": 0.05,
+      "nps_target": 50
+    },
+    "virality": {
+      "k_factor_target": 0.30,
+      "referral_rate_target": 0.15,
+      "invite_acceptance_rate_target": 0.25
+    }
+  },
+  "alert_thresholds": {
+    "critical": {
+      "daily_signups_drop_pct": 0.30,
+      "activation_rate_min": 0.30,
+      "error_rate_max": 0.10
+    },
+    "warning": {
+      "daily_signups_drop_pct": 0.15,
+      "activation_rate_min": 0.45,
+      "d7_retention_min": 0.30
+    }
+  }
+}
